@@ -1,0 +1,120 @@
+{
+ "type": "post",
+ "slug": "spotify-lossless-bluetooth",
+ "category": "lyd-og-streaming",
+ "breadcrumb": "Spotify lossless og Bluetooth",
+ "keywords": "lossless flac aptx ldac sbc aac trådløse hovedtelefoner lydkvalitet",
+ "seoTitle": "Spotify lossless og Bluetooth – hvorfor lyder det ens?",
+ "description": "Spotify har fået lossless, men trådløse hovedtelefoner kan ikke modtage det hele. Se, hvad Bluetooth kan klare, og hvordan du får den fulde lyd.",
+ "h1": "Spotify er blevet lossless, men dine trådløse hovedtelefoner er ikke fulgt med",
+ "teaser": "Lyden er perfekt, når den forlader telefonen. Så kommer Bluetooth og pakker den sammen igen.",
+ "excerpt": "Spotify slog lossless til i september 2025, og Danmark var med fra start. Alligevel hører de færreste nogen forskel. Det skyldes sjældent ørerne.",
+ "published": "2026-12-27",
+ "updated": "2026-12-27",
+ "hero": {
+  "image": "hero-hovedtelefoner",
+  "alt": "Hovedtelefoner med brunt læder og et kabel på et bord",
+  "pos": "50% 50%"
+ },
+ "intro": [
+  "Spotify slog lossless til i september 2025, og Danmark var blandt de første lande. Det koster ikke ekstra, hvis du har Premium. Alligevel hører de færreste nogen forskel, og det skyldes sjældent ørerne.",
+  "Forklaringen ligger mellem telefonen og hovedtelefonerne. Bluetooth er simpelthen et for smalt rør. Det skriver <a href=\"https://newsroom.spotify.com/2025-09-10/lossless-listening-arrives-on-spotify-premium-with-a-richer-more-detailed-listening-experience/\" target=\"_blank\" rel=\"noopener\">Spotify selv</a> i deres egen lancering."
+ ],
+ "sections": [
+  {
+   "nav": "Hvad er lossless?",
+   "title": "Hvad er lossless egentlig?",
+   "blocks": [
+    "Når musik bliver gemt som mp3 eller lignende, bliver noget smidt væk for at spare plads. Det er lavet snedigt, så du helst ikke skal lægge mærke til det. Lossless pakker også filen, men uden at smide noget ud. Alt er der, når den bliver pakket ud igen.",
+    "Spotify leverer op til 24 bit og 44,1 kHz. En almindelig cd har 16 bit og den samme frekvens. Det er altså cd-kvalitet eller lidt derover."
+   ]
+  },
+  {
+   "nav": "Hvad kan Bluetooth?",
+   "title": "Så meget lyd kan Bluetooth bære",
+   "blocks": [
+    "Ukomprimeret lyd i cd-kvalitet fylder 1.411 kbit/s. Lyd sendt med Bluetooth bliver pakket af det, der hedder en codec. Telefonen og hovedtelefonerne finder selv den bedste, de har til fælles.",
+    {
+     "table": {
+      "caption": "Codecs til Bluetooth og deres bithastighed",
+      "head": [
+       "Codec",
+       "Højst omkring",
+       "Findes typisk i"
+      ],
+      "rows": [
+       [
+        "SBC",
+        "328 kbit/s",
+        "Alt med Bluetooth"
+       ],
+       [
+        "AAC",
+        "256 kbit/s",
+        "iPhone og AirPods"
+       ],
+       [
+        "aptX",
+        "352 kbit/s",
+        "Mange Android-telefoner"
+       ],
+       [
+        "aptX HD",
+        "576 kbit/s",
+        "Nyere Android-telefoner"
+       ],
+       [
+        "LDAC",
+        "990 kbit/s",
+        "Sony og mange Android-telefoner"
+       ],
+       [
+        "Lyd i cd-kvalitet",
+        "1.411 kbit/s",
+        "Kabel eller wi-fi"
+       ]
+      ]
+     }
+    },
+    "Selv LDAC når ikke op på det, en cd fylder. Der findes en nyere udgave, som hedder aptX Lossless, og den kan i teorien klare cd-kvalitet. Den kræver bare, at både telefon og hovedtelefoner har den, og det er stadig sjældent."
+   ]
+  },
+  {
+   "nav": "Kan du høre det?",
+   "title": "Kan du overhovedet høre forskel?",
+   "blocks": [
+    "Måske. Spotify skriver på deres <a href=\"https://support.spotify.com/dk/article/lossless-audio-quality/\" target=\"_blank\" rel=\"noopener\">danske hjælpeside</a>, at lossless ikke giver alle lyttere en markant bedre oplevelse. Det er ærligt sagt af et firma, der lige har brugt flere år på at lave det.",
+    "På bussen er støjen omkring dig et større problem end din codec. Hjemme i sofaen med gode hovedtelefoner kan du lytte efter efterklang og bækkener. Det er der, en komprimeret fil først giver sig."
+   ]
+  },
+  {
+   "nav": "Få det hele med",
+   "title": "Sådan får du det hele med",
+   "blocks": [
+    {
+     "ol": [
+      "Slå lossless til under lydkvalitet i Spotify. Det skal gøres på hver enhed.",
+      "Brug wi-fi, når du kan. Filerne er store og æder hurtigt mobildata.",
+      "Sæt et kabel i hovedtelefonerne. Telefoner uden jackstik kræver en adapter til usb-c.",
+      "Vælg Spotify Connect til højttaleren i stedet for Bluetooth. Så henter højttaleren selv musikken over wi-fi."
+     ]
+    },
+    "Det sidste punkt er det letteste. Mange trådløse højttalere har Spotify Connect indbygget, og så får du hele kvaliteten uden et eneste kabel."
+   ]
+  },
+  {
+   "nav": "Skal du skifte?",
+   "title": "Skal du købe nye hovedtelefoner?",
+   "blocks": [
+    "Nej, ikke på grund af lossless. Et par trådløse med god lyd slår et par dårlige med kabel hver gang. Codec er noget, du kan se på, når du alligevel skal have nye.",
+    "Det samme gælder pladespillere med Bluetooth. Både Sony og TEAC i <a href=\"/bedste-pladespiller/\">vores guide til pladespillere</a> har aptX Adaptive, og det får du kun glæde af, hvis hovedtelefonerne også har det.",
+    "Lydstyrken betyder i øvrigt mere, end de fleste tror. Læs om <a href=\"/loudness-krigen/\">loudness-krigen</a>, hvis du vil vide, hvorfor nogle album lyder flade uanset kvaliteten."
+   ]
+  }
+ ],
+ "related": [
+  "loudness-krigen",
+  "bedste-pladespiller",
+  "danske-album-vinyl"
+ ]
+}

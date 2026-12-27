@@ -1,0 +1,152 @@
+{
+ "type": "post",
+ "slug": "danske-album-vinyl",
+ "category": "dansk-musik",
+ "breadcrumb": "Danske album på vinyl",
+ "keywords": "gasolin kliché kim larsen tv-2 sort sol mew trentemøller agnes obel kulturkanon",
+ "seoTitle": "Danske album på vinyl – 8 plader fra 1973 til 2010",
+ "description": "Otte danske album, der er skabt til at blive hørt fra ende til anden. Fra Gasolin' 3 til Agnes Obel, med årstal, historie og et sted at begynde.",
+ "h1": "Otte danske album, der fortjener en plads på pladespilleren",
+ "teaser": "Fra Gasolin' til Agnes Obel. Alle otte er bedst, når du hører dem fra ende til anden.",
+ "excerpt": "Der blev solgt 488.000 lp'er i Danmark i 2025. Er der plads til en mere på hylden, så begynd med de hjemlige album, der er tænkt som en helhed.",
+ "published": "2026-12-27",
+ "updated": "2026-12-27",
+ "hero": {
+  "image": "hero-pladekasser",
+  "alt": "Kasser med brugte lp'er i en pladebutik",
+  "pos": "50% 55%"
+ },
+ "intro": [
+  "Der blev solgt 488.000 lp'er i Danmark i 2025. I 2016 var tallet 114.000. Det viser <a href=\"https://via.ritzau.dk/pressemeddelelse/14934528/ifpi-danmark-lancerer-ny-strategi-og-nogletal-for-2025-flere-kvinder-i-musikken-og-fortsat-vinylboom-praeger-udviklingen\" target=\"_blank\" rel=\"noopener\">tallene fra IFPI Danmark</a>. Er der stadig plads på hylden, har vi nogle forslag fra den hjemlige side.",
+  "Her er otte danske album i den rækkefølge, de udkom. Det er ikke en rangliste. Fælles for dem er, at de er tænkt som en helhed, og at de vinder ved, at du bliver siddende."
+ ],
+ "sections": [
+  {
+   "nav": "1973 til 1983",
+   "title": "Rock på dansk finder sin form",
+   "blocks": [
+    {
+     "album": {
+      "year": "1973",
+      "title": "Gasolin' 3",
+      "artist": "Gasolin'",
+      "text": [
+       "Det tredje album er der, hvor Gasolin' for alvor lyder som sig selv. Her er skæve historier fra København og guitarer, der fylder rummet ud. Producer var englænderen Roy Thomas Baker, som kort efter blev kendt for sit arbejde med Queen."
+      ],
+      "track": "Det var Inga, Katinka og smukke Charley på sin Harley"
+     }
+    },
+    {
+     "album": {
+      "year": "1980",
+      "title": "Supertanker",
+      "artist": "Kliché",
+      "text": [
+       "En debut, der stadig lyder, som om den kom ud i går. Kliché skar det hele ned til en stram rytme og korte sætninger. To af numrene citerer endda Maos lille røde.",
+       "Albummet kom med i <a href=\"https://da.wikipedia.org/wiki/Supertanker_(album)\" target=\"_blank\" rel=\"noopener\">Kulturkanonen i 2006</a>, og det er let at høre hvorfor. Sæt den på en aften, hvor der er helt stille."
+      ],
+      "track": "Militskvinder"
+     }
+    },
+    {
+     "album": {
+      "year": "1983",
+      "title": "Midt om natten",
+      "artist": "Kim Larsen",
+      "text": [
+       "Du kender den. Det gør alle. Albummet lå øverst på hitlisten i 23 uger og regnes for det bedst sælgende i Danmark nogensinde, med anslået over 650.000 solgte eksemplarer.",
+       "Netop derfor er der mange, der ikke har hørt den fra start til slut i årevis. Prøv det. Den er mørkere, end du husker. Og fordi så mange blev solgt, er den til at finde brugt."
+      ],
+      "track": "Papirsklip"
+     }
+    }
+   ]
+  },
+  {
+   "nav": "1988 til 1991",
+   "title": "Mørkere toner og store ambitioner",
+   "blocks": [
+    {
+     "album": {
+      "year": "1988",
+      "title": "Nærmest lykkelig",
+      "artist": "tv·2",
+      "text": [
+       "Steffen Brandt skrev både tekst og musik til alle numrene, og han var sjældent skarpere. Det handler om parforhold og hverdag, og melodierne er så gode, at du først opdager melankolien bagefter.",
+       "Også denne er med i Kulturkanonen. Den solgte omkring 180.000 eksemplarer."
+      ],
+      "track": "De finder det helt naturligt"
+     }
+    },
+    {
+     "album": {
+      "year": "1991",
+      "title": "Flow My Firetear",
+      "artist": "Sort Sol",
+      "text": [
+       "Sort Sol begyndte som punkbandet Sods. Med Flow My Firetear fik de et bredt publikum uden at blive pænere. Pladen blev kåret som årets danske udgivelse i 1992.",
+       "Lise Cabble fra Miss B. Haven synger med på flere numre, og rockguitaristen Link Wray kigger forbi til sidst."
+      ],
+      "track": "Siggimund Blue"
+     }
+    }
+   ]
+  },
+  {
+   "nav": "2003 til 2010",
+   "title": "Dansk musik, som resten af verden lyttede til",
+   "blocks": [
+    {
+     "album": {
+      "year": "2003",
+      "title": "Frengers",
+      "artist": "Mew",
+      "text": [
+       "Titlen er en blanding af ordene friends og strangers. Seks af de ti numre havde Mew allerede udgivet på mindre plader. De blev indspillet igen, og denne gang fik lyden den plads, den havde brug for.",
+       "Slutnummeret varer næsten ni minutter. Det er svært at komme uden om, og du skal heller ikke prøve."
+      ],
+      "track": "Comforting Sounds"
+     }
+    },
+    {
+     "album": {
+      "year": "2006",
+      "title": "The Last Resort",
+      "artist": "Trentemøller",
+      "text": [
+       "Et album næsten uden sang, der passer lige så godt til en regnvejrsdag som til et mørkt klubrum. Det internationale medie Resident Advisor satte det på femtepladsen over årets album.",
+       "I Danmark solgte det platin. Det er sjældent for elektronisk musik. Har du nye højttalere, er det her pladen, du skal prøve dem med."
+      ],
+      "track": "Take Me Into Your Skin"
+     }
+    },
+    {
+     "album": {
+      "year": "2010",
+      "title": "Philharmonics",
+      "artist": "Agnes Obel",
+      "text": [
+       "Klaver og stemme med meget luft imellem. Agnes Obel har selv peget på komponisten Erik Satie som inspiration, og det kan høres i de små gentagelser.",
+       "Tre af numrene er uden sang. Albummet nåede førstepladsen både i Danmark og i Belgien. En stille plade som denne kræver, at vinylen er ren, så børst den af først."
+      ],
+      "track": "Riverside"
+     }
+    }
+   ]
+  },
+  {
+   "nav": "Find pladerne",
+   "title": "Hvor finder du dem på vinyl?",
+   "blocks": [
+    "Ikke alle otte bliver trykt hele tiden. Se først, om der findes et nyt oplag, for det koster ofte mindre end en gammel original i god stand.",
+    "På brugtmarkedet skal du se på pladen, før du ser på coveret. Hold den op i lyset, så ridserne træder frem. Er den bare støvet, kan den som regel <a href=\"/rens-vinylplader/\">reddes med en god rensning</a>.",
+    "Mangler du noget at spille dem på, har vi en guide til <a href=\"/bedste-pladespiller/\">de bedste pladespillere</a>."
+   ]
+  }
+ ],
+ "related": [
+  "bedste-pladespiller",
+  "rens-vinylplader",
+  "loudness-krigen"
+ ]
+}

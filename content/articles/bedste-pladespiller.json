@@ -1,0 +1,708 @@
+{
+ "type": "guide",
+ "slug": "bedste-pladespiller",
+ "category": "vinyl",
+ "breadcrumb": "Bedste pladespiller",
+ "keywords": "pladespiller bedst i test grammofon vinyl bluetooth højttalere audio-technica sony pro-ject teac denver",
+ "seoTitle": "Pladespiller bedst i test {year} – 7 modeller til vinyl",
+ "description": "Find den bedste pladespiller til dit budget. Vi har sammenlignet syv modeller fra 550 til 3.750 kr. med point, plusser og minusser.",
+ "h1": "De bedste pladespillere til både begyndere og samlere",
+ "teaser": "Du behøver ikke bruge en formue. Men der er stor forskel på, hvad du får for pengene.",
+ "excerpt": "Vinyl er blevet populært igen, og det kan ses på hylderne. Der findes pladespillere til 500 kroner og til 50.000. Her er syv, du kan købe i danske butikker lige nu.",
+ "published": "2026-12-27",
+ "updated": "2026-12-27",
+ "checked": "2026-12-27",
+ "hero": {
+  "image": "hero-pladespiller",
+  "alt": "Sort plade, der drejer rundt på en pladespiller med sølvfarvet tonearm set oppefra",
+  "pos": "60% 50%"
+ },
+ "intro": [
+  "En pladespiller er en enkel maskine. En motor drejer pladen, og en nål følger rillen. Alligevel lyder to modeller sjældent ens, for det hele afhænger af, hvor roligt nålen får lov at arbejde.",
+  "Vi har valgt syv modeller fra omkring 550 til 3.750 kroner. Den billigste har højttalere indbygget, og den dyreste sender lyden trådløst. Midt imellem ligger de fleste gode køb."
+ ],
+ "picksNav": "Vores valg",
+ "picksTitle": "Fire pladespillere, vi ville begynde med",
+ "reviewsNav": "Vurderinger",
+ "reviewsTitle": "Syv pladespillere, én for én",
+ "tableNav": "Sammenligning",
+ "tableTitle": "Tallene side om side",
+ "tableIntro": "Forforstærker betyder her, at du kan sætte pladespilleren direkte til en aktiv højttaler eller et almindeligt anlæg. Wow og flutter viser, hvor meget hastigheden svinger. Et lavt tal er bedst.",
+ "columns": [
+  {
+   "key": "drive",
+   "label": "Træk"
+  },
+  {
+   "key": "auto",
+   "label": "Betjening"
+  },
+  {
+   "key": "pre",
+   "label": "Forforstærker"
+  },
+  {
+   "key": "bt",
+   "label": "Bluetooth"
+  },
+  {
+   "key": "wow",
+   "label": "Wow og flutter"
+  },
+  {
+   "key": "kg",
+   "label": "Vægt"
+  }
+ ],
+ "criteria": [
+  "Lyd",
+  "Byggekvalitet",
+  "Betjening",
+  "Pris"
+ ],
+ "products": [
+  {
+   "id": "at-lp120xusb",
+   "name": "Audio-Technica AT-LP120XUSB",
+   "award": "Bedst samlet",
+   "scores": [
+    8,
+    9,
+    7,
+    9
+   ],
+   "verdict": "Tung og stabil, og nem at opgradere. Den holder, også når samlingen vokser.",
+   "price": "Omkring 2.400 kr.",
+   "stores": [
+    {
+     "store": "proshop",
+     "url": "https://www.proshop.dk/Pladespiller/Audio-Technica-AT-LP120XUSB-Manuel-Direkte-drev-USB-Pladespiller-Sort/2851002"
+    },
+    {
+     "store": "csmegastore",
+     "url": "https://www.csmegastore.dk/i/5635534/audio-technica-at-lp120xusb-pladespiller-sort"
+    }
+   ],
+   "specs": [
+    [
+     "Træk",
+     "Direkte"
+    ],
+    [
+     "Hastigheder",
+     "33, 45 og 78"
+    ],
+    [
+     "Pickup",
+     "AT-VM95E"
+    ],
+    [
+     "Forforstærker",
+     "Ja, kan slås fra"
+    ],
+    [
+     "Bluetooth",
+     "Nej"
+    ],
+    [
+     "USB",
+     "Ja, til optagelse"
+    ],
+    [
+     "Wow og flutter",
+     "0,2 %"
+    ],
+    [
+     "Vægt",
+     "8 kg"
+    ]
+   ],
+   "pros": [
+    "Otte kilo, der ikke lader sig ryste",
+    "Spiller også gamle 78'ere",
+    "Pickup og nål kan skiftes",
+    "Hastigheden kan finjusteres"
+   ],
+   "cons": [
+    "Skal indstilles, før du kan spille",
+    "Hyletone, når du optager via USB"
+   ],
+   "text": [
+    "AT-LP120XUSB ligner en klassisk dj-pladespiller, og det er der en grund til. Motoren sidder direkte under tallerkenen, så pladen er oppe i fart med det samme. Vægten på otte kilo gør, at den bliver stående, når nogen går hen over gulvet.",
+    "<a href=\"https://www.loudersound.com/reviews/audio-technica-at-lp120xusb-review\" target=\"_blank\" rel=\"noopener\">Louder</a> kalder den næsten stødsikker i deres test og er glad for lyden, også gennem den indbyggede forforstærker. <a href=\"https://techgearlab.com/reviews/audio/turntable/audio-technica-at-lp120xusb\" target=\"_blank\" rel=\"noopener\">TechGearLab</a> har den på andenpladsen blandt alle de pladespillere, de har testet.",
+    "Du skal selv indstille kontravægten, første gang du bruger den. Det tager et kvarter med vejledningen ved hånden. Til gengæld kan du senere sætte en bedre nål i uden at skifte pickuppen.",
+    "USB-udgangen er mindre vellykket. Louder hørte en svag hyletone på optagelserne, især mellem numrene. Køb den altså for at spille plader, og se optagelsen som en ekstra ting."
+   ],
+   "table": {
+    "drive": "Direkte",
+    "auto": "Manuel",
+    "pre": "Ja",
+    "bt": "Nej",
+    "wow": "0,2 %",
+    "kg": "8 kg"
+   }
+  },
+  {
+   "id": "sony-ps-lx3bt",
+   "name": "Sony PS-LX3BT",
+   "award": "Bedst til begyndere",
+   "scores": [
+    8,
+    6,
+    10,
+    8
+   ],
+   "verdict": "Tryk på start, og så klarer den resten. Lyden er bedre, end kassen ser ud til.",
+   "price": "Omkring 2.200 kr.",
+   "stores": [
+    {
+     "store": "csmegastore",
+     "url": "https://www.csmegastore.dk/i/25303191/sony-ps-lx3bt-pladespiller"
+    }
+   ],
+   "specs": [
+    [
+     "Træk",
+     "Rem"
+    ],
+    [
+     "Hastigheder",
+     "33 og 45"
+    ],
+    [
+     "Pickup",
+     "Fast, nålen kan skiftes"
+    ],
+    [
+     "Forforstærker",
+     "Ja, kan slås fra"
+    ],
+    [
+     "Bluetooth",
+     "Ja, aptX Adaptive"
+    ],
+    [
+     "USB",
+     "Kun strøm"
+    ],
+    [
+     "Wow og flutter",
+     "0,1 %"
+    ],
+    [
+     "Vægt",
+     "3,5 kg"
+    ]
+   ],
+   "pros": [
+    "Helt automatisk",
+    "Klar og velordnet lyd i test",
+    "Kan sende trådløst i god kvalitet",
+    "God forforstærker indbygget"
+   ],
+   "cons": [
+    "Pickuppen kan ikke skiftes",
+    "Let kasse med billige knapper"
+   ],
+   "text": [
+    "Forgængeren stod i årevis på What Hi-Fis liste over de bedste pladespillere med Bluetooth. PS-LX3BT er afløseren fra 2026. Du lægger pladen på og trykker på start. Armen finder selv rillen, og den kører tilbage, når siden er slut.",
+    "<a href=\"https://www.whathifi.com/hi-fi/turntables/sony-ps-lx3bt\" target=\"_blank\" rel=\"noopener\">What Hi-Fi</a> roser den for en samlet og detaljeret lyd og skriver, at de helt glemte, at det var en automatisk model. På meget tætte numre kan den dog få travlt.",
+    "Bagsiden er, at den ikke vokser med dig. Nålen kan skiftes, men pickuppen sidder fast. Vil du skrue og eksperimentere om et par år, er Audio-Technica øverst et bedre sted at begynde."
+   ],
+   "table": {
+    "drive": "Rem",
+    "auto": "Automatisk",
+    "pre": "Ja",
+    "bt": "Ja",
+    "wow": "0,1 %",
+    "kg": "3,5 kg"
+   }
+  },
+  {
+   "id": "at-lpw50pb",
+   "name": "Audio-Technica AT-LPW50PB",
+   "award": "Bedste lyd for pengene",
+   "scores": [
+    9,
+    8,
+    6,
+    8
+   ],
+   "verdict": "En smuk og stille pladespiller til dig, der bare vil sidde og lytte.",
+   "price": "Omkring 2.850 kr.",
+   "stores": [
+    {
+     "store": "csmegastore",
+     "url": "https://www.csmegastore.dk/i/7082019/audio-technica-at-lpw50pb-pladespiller-sort"
+    }
+   ],
+   "specs": [
+    [
+     "Træk",
+     "Rem"
+    ],
+    [
+     "Hastigheder",
+     "33 og 45"
+    ],
+    [
+     "Pickup",
+     "AT-VM95E"
+    ],
+    [
+     "Tonearm",
+     "Kulfiber"
+    ],
+    [
+     "Forforstærker",
+     "Ja, kan slås fra"
+    ],
+    [
+     "Bluetooth",
+     "Nej"
+    ],
+    [
+     "Wow og flutter",
+     "0,15 %"
+    ],
+    [
+     "Vægt",
+     "5,6 kg"
+    ]
+   ],
+   "pros": [
+    "30 mm tyk sokkel dæmper rystelser",
+    "Tonearm i kulfiber",
+    "Pickuppen er justeret fra fabrikken",
+    "Blank, sort finish"
+   ],
+   "cons": [
+    "Ingen automatik",
+    "Tænd og sluk sidder bagpå",
+    "Stikkene kan sidde løst"
+   ],
+   "text": [
+    "Her er pengene brugt på det, du hører. Soklen er 30 millimeter tyk, og armen er af kulfiber. Du får hverken Bluetooth eller USB, og det er lidt af pointen.",
+    "I <a href=\"https://www.whathifi.com/reviews/audio-technica-at-lpw50pb\" target=\"_blank\" rel=\"noopener\">testen hos What Hi-Fi</a> fik den ros for både lyd og udseende. Anmelderen kontrollerede også indstillingen fra fabrikken. Pickuppen sad perfekt, og nåletrykket ramte kun en tiendedel gram ved siden af.",
+    "Vær opmærksom på stikkene bagpå. De er en anelse smallere end normalt, så kablet kan sidde løst. Testen løste det ved at klemme stikket lidt sammen.",
+    "Pickuppen er den samme som på AT-LP120XUSB. Vælg LPW50PB, hvis du vil have ro og pæn finish, og den anden, hvis du vil have 78 omdrejninger og flere knapper."
+   ],
+   "table": {
+    "drive": "Rem",
+    "auto": "Manuel",
+    "pre": "Ja",
+    "bt": "Nej",
+    "wow": "0,15 %",
+    "kg": "5,6 kg"
+   }
+  },
+  {
+   "id": "pro-ject-e1-2",
+   "name": "Pro-Ject E1.2",
+   "award": "Bedst til hi-fi-anlægget",
+   "scores": [
+    9,
+    8,
+    6,
+    6
+   ],
+   "verdict": "Enkel og meget musikalsk, hvis du allerede har en forstærker.",
+   "price": "Omkring 3.400 kr.",
+   "stores": [
+    {
+     "store": "csmegastore",
+     "url": "https://www.csmegastore.dk/i/25147861/pro-ject-e-1-2-automatisk-remdrevet-pladespiller-valn%c3%b8d"
+    }
+   ],
+   "specs": [
+    [
+     "Træk",
+     "Rem"
+    ],
+    [
+     "Hastigheder",
+     "33 og 45"
+    ],
+    [
+     "Pickup",
+     "Pro-Ject Pick it MM E"
+    ],
+    [
+     "Tallerken",
+     "Aluminium, 730 g"
+    ],
+    [
+     "Forforstærker",
+     "Nej"
+    ],
+    [
+     "Bluetooth",
+     "Nej"
+    ],
+    [
+     "Wow og flutter",
+     "0,23 %"
+    ],
+    [
+     "Vægt",
+     "3,6 kg"
+    ]
+   ],
+   "pros": [
+    "Naturlig og fyldig lyd i test",
+    "Nåletryk er indstillet fra fabrikken",
+    "Bygget i Europa"
+   ],
+   "cons": [
+    "Kræver forstærker med phono-indgang",
+    "Kun tre fødder",
+    "Prisen er høj i Danmark lige nu"
+   ],
+   "text": [
+    "E1.2 er skåret ind til benet. Der er en motor, en arm og en tallerken af støbt aluminium. <a href=\"https://www.loudersound.com/tech/record-players-turntables/project-e1.2-turntable-review\" target=\"_blank\" rel=\"noopener\">Louder</a> beskriver lyden som naturlig og med god tyngde og mener, at den er svær at slå i sin klasse.",
+    "Den har ingen forforstærker. Du skal altså bruge en forstærker med phono-indgang eller købe en lille boks ved siden af. Kablet er monteret fast, så det kan heller ikke bare skiftes.",
+    "Butikken skriver automatisk i produktnavnet, men E1.2 er helt manuel. Du løfter selv armen, når siden er slut. En enkelt knap vælger mellem 33 og 45.",
+    "Prisen trækker ned. Den danske pris ligger klart over de 329 euro, som Pro-Ject lancerede den til. Har du tid til at vente på et tilbud, er den et langt bedre køb."
+   ],
+   "table": {
+    "drive": "Rem",
+    "auto": "Manuel",
+    "pre": "Nej",
+    "bt": "Nej",
+    "wow": "0,23 %",
+    "kg": "3,6 kg"
+   }
+  },
+  {
+   "id": "teac-tn-400bt-x",
+   "name": "TEAC TN-400BT-X",
+   "award": "Bedst med Bluetooth",
+   "pick": false,
+   "scores": [
+    8,
+    7,
+    7,
+    6
+   ],
+   "verdict": "Valnød, tre hastigheder og trådløs lyd i samme kasse.",
+   "price": "Omkring 3.750 kr.",
+   "stores": [
+    {
+     "store": "csmegastore",
+     "url": "https://www.csmegastore.dk/i/21071800/teac-tn-400bt-x-remdrevet-pladespiller-med-bluetooth-sort-valn%c3%b8d"
+    },
+    {
+     "store": "proshop",
+     "url": "https://www.proshop.dk/Pladespiller/TEAC-TN-400BT-X-Pladespiller-Brun/3391398"
+    }
+   ],
+   "specs": [
+    [
+     "Træk",
+     "Rem"
+    ],
+    [
+     "Hastigheder",
+     "33, 45 og 78"
+    ],
+    [
+     "Pickup",
+     "MM fra Audio-Technica"
+    ],
+    [
+     "Forforstærker",
+     "Ja, kan slås fra"
+    ],
+    [
+     "Bluetooth",
+     "5.2 med aptX Adaptive"
+    ],
+    [
+     "Wow og flutter",
+     "0,2 %"
+    ],
+    [
+     "Signal/støj",
+     "67 dB"
+    ],
+    [
+     "Vægt",
+     "4,9 kg"
+    ]
+   ],
+   "pros": [
+    "Kan spille 78'ere",
+    "God lyd både med og uden kabel",
+    "Pickuppen kan skiftes",
+    "Flot finér af valnød"
+   ],
+   "cons": [
+    "Stopper ikke selv",
+    "Bump mod kassen kan høres",
+    "Du betaler for udseendet"
+   ],
+   "text": [
+    "TEAC er til dig, der både vil have en pæn pladespiller og kunne tage hovedtelefoner på. <a href=\"https://www.ecoustics.com/reviews/teac-tn-400bt-x-turntable/\" target=\"_blank\" rel=\"noopener\">Ecoustics</a> fik en balanceret og klar lyd ud af den og skriver, at gode hovedtelefoner med aptX næsten kunne følge med højttalerne.",
+    "Testen fandt også et par svage punkter. Soklen er let, så det kan høres, hvis du støder til den, mens pladen spiller. Remmen er besværlig at montere, især med store fingre.",
+    "Den stopper ikke selv, når siden er slut. Det er lidt ærgerligt på en model med Bluetooth, for så sidder du måske i et andet rum."
+   ],
+   "table": {
+    "drive": "Rem",
+    "auto": "Manuel",
+    "pre": "Ja",
+    "bt": "Ja",
+    "wow": "0,2 %",
+    "kg": "4,9 kg"
+   }
+  },
+  {
+   "id": "at-lp60xbt",
+   "name": "Audio-Technica AT-LP60XBT",
+   "award": "Billigst med automatik",
+   "pick": false,
+   "scores": [
+    6,
+    5,
+    9,
+    7
+   ],
+   "verdict": "Den letteste vej ind i vinyl, så længe du ikke forventer for meget.",
+   "price": "Omkring 1.600 kr.",
+   "stores": [
+    {
+     "store": "csmegastore",
+     "url": "https://www.csmegastore.dk/i/5297888/audio-technica-at-lp60xbt-pladespiller-remdrevet-fuldautomatisk-bluetooth-sort",
+     "note": "sort"
+    },
+    {
+     "store": "proshop",
+     "url": "https://www.proshop.dk/Pladespiller/Audio-Technica-AT-LP60XBT-Automatisk-Remdrev-Bluetooth-Pladespiller-Hvid/2851000",
+     "note": "hvid"
+    }
+   ],
+   "specs": [
+    [
+     "Træk",
+     "Rem"
+    ],
+    [
+     "Hastigheder",
+     "33 og 45"
+    ],
+    [
+     "Pickup",
+     "Fast, nålen kan skiftes"
+    ],
+    [
+     "Forforstærker",
+     "Ja, kan slås fra"
+    ],
+    [
+     "Bluetooth",
+     "Ja"
+    ],
+    [
+     "Wow og flutter",
+     "0,25 %"
+    ],
+    [
+     "Signal/støj",
+     "50 dB"
+    ],
+    [
+     "Vægt",
+     "2,6 kg"
+    ]
+   ],
+   "pros": [
+    "Fuld automatik til en lav pris",
+    "Bluetooth og forforstærker følger med",
+    "Fylder ikke meget"
+   ],
+   "cons": [
+    "Meget plastik",
+    "Mangler detaljer på tætte numre",
+    "Nålen kan hoppe"
+   ],
+   "text": [
+    "AT-LP60XBT gør det samme som Sony til en lavere pris. Du trykker på en knap, og armen klarer resten.",
+    "<a href=\"https://www.whathifi.com/reviews/audio-technica-at-lp60xbt\" target=\"_blank\" rel=\"noopener\">What Hi-Fi</a> gav den tre stjerner. Musikken hænger pænt sammen, men kassen føles billig, og detaljerne forsvinder, når der sker meget på én gang. <a href=\"https://hifi.de/test/audio-technica-at-lp60xbt-test-105443\" target=\"_blank\" rel=\"noopener\">HIFI.DE</a> oplevede, at nålen let hopper ud af rillen.",
+    "Den er fin på et værelse eller som gave. Kan du finde de sidste penge, er Sony det bedre køb."
+   ],
+   "table": {
+    "drive": "Rem",
+    "auto": "Automatisk",
+    "pre": "Ja",
+    "bt": "Ja",
+    "wow": "0,25 %",
+    "kg": "2,6 kg"
+   }
+  },
+  {
+   "id": "denver-vpl-230",
+   "name": "Denver VPL-230B",
+   "award": "Billigst med højttalere",
+   "pick": false,
+   "scores": [
+    3,
+    4,
+    8,
+    8
+   ],
+   "verdict": "Alt i én kasse til prisen for et par nye plader.",
+   "price": "Omkring 550 kr.",
+   "stores": [
+    {
+     "store": "csmegastore",
+     "url": "https://www.csmegastore.dk/i/10358499/denver-vpl-230b-pladespiller-bluetooth-usb-33-1-3-45-78-rpm-sort"
+    },
+    {
+     "store": "proshop",
+     "url": "https://www.proshop.dk/Pladespiller/VPL-230B/3206175"
+    }
+   ],
+   "specs": [
+    [
+     "Hastigheder",
+     "33, 45 og 78"
+    ],
+    [
+     "Højttalere",
+     "2 indbyggede, 2 W"
+    ],
+    [
+     "Bluetooth",
+     "Ja"
+    ],
+    [
+     "USB og SD",
+     "Ja"
+    ],
+    [
+     "Udgang",
+     "RCA"
+    ],
+    [
+     "Autostop",
+     "Ja"
+    ],
+    [
+     "Mål",
+     "37,6 × 37 × 12,5 cm"
+    ],
+    [
+     "Vægt",
+     "3,75 kg"
+    ]
+   ],
+   "pros": [
+    "Spiller lige ud af æsken",
+    "Kan også afspille fra USB og SD-kort",
+    "Tre hastigheder"
+   ],
+   "cons": [
+    "To watt fylder ikke en stue",
+    "Vi har ikke fundet en uafhængig test"
+   ],
+   "text": [
+    "Denver er den eneste på listen med højttalere. Du sætter stikket i og spiller. To watt er nok til baggrundsmusik på et værelse, men ikke til en stue med gæster.",
+    "Vi har ikke kunnet finde en troværdig test, så pointene bygger kun på specifikationerne. Se den som en sjov måde at prøve vinyl på. Har du plader, du holder af, bør de drejes på en af modellerne længere oppe.",
+    "Der er en udgang bagpå, så du kan sætte bedre højttalere til senere. Det løfter lyden mere end noget andet, du kan gøre ved den."
+   ],
+   "table": {
+    "drive": "Ikke oplyst",
+    "auto": "Autostop",
+    "pre": "Ja",
+    "bt": "Ja",
+    "wow": "Ikke oplyst",
+    "kg": "3,8 kg"
+   }
+  }
+ ],
+ "sections": [
+  {
+   "nav": "Hvad skal du bruge?",
+   "title": "Hvad skal du bruge ud over selve pladespilleren?",
+   "blocks": [
+    "Signalet fra en nål er meget svagt. Det skal forstærkes i en phono-forforstærker, før resten af anlægget kan bruge det. Seks af de syv modeller her har den indbygget, så du kan nøjes med et par aktive højttalere.",
+    "Ældre stereoanlæg har ofte en indgang mærket phono. Bruger du den, skal pladespillerens egen forforstærker slås fra. Ellers bliver lyden forstærket to gange, og så forvrænger den.",
+    "Køb også en pladebørste med det samme. Støv er den største kilde til knas, og i <a href=\"/rens-vinylplader/\">artiklen om at rense vinylplader</a> kan du se, hvordan du gør."
+   ]
+  },
+  {
+   "nav": "Rem eller direkte træk",
+   "title": "Remtræk eller direkte træk?",
+   "blocks": [
+    "Med remtræk sidder motoren ude i siden og trækker tallerkenen med et gummibånd. Båndet holder motorens rystelser væk fra nålen. Derfor er det den almindelige løsning på pladespillere til stuen.",
+    "Med direkte træk sidder motoren under pladen. Den starter hurtigt og holder farten præcist. Dj'er kan ikke undvære det, og der er ingen rem, som skal skiftes efter nogle år.",
+    "I den her prisklasse betyder pickup og opstilling mere end trækket. Lad det ikke afgøre dit valg."
+   ]
+  },
+  {
+   "nav": "Bluetooth",
+   "title": "Giver Bluetooth mening på vinyl?",
+   "blocks": [
+    "Nogle synes, det er helligbrøde. Vi synes, det er praktisk. En trådløs højttaler i køkkenet er bedre end en plade, der aldrig bliver spillet.",
+    "Du mister lidt undervejs, for lyden bliver komprimeret. Hvor meget afhænger af, hvad pladespilleren og højttaleren kan tale sammen om. Det har vi forklaret i <a href=\"/spotify-lossless-bluetooth/\">artiklen om lossless og Bluetooth</a>.",
+    "Sæt et kabel i, når du vil lytte ordentligt. Alle modellerne med Bluetooth her har også en almindelig udgang."
+   ]
+  },
+  {
+   "nav": "Opstilling",
+   "title": "Sådan stiller du den rigtigt op",
+   "blocks": [
+    {
+     "ol": [
+      "Find et fast og vandret underlag. En tung reol er bedre end et lille bord på et trægulv.",
+      "Hold den væk fra højttalerne. Står de på samme hylde, kan bassen få nålen til at ryste.",
+      "Indstil nåletrykket efter vejledningen, hvis modellen er manuel. For AT-VM95E er det omkring 2 gram.",
+      "Stil modvirkningen af skubbet indad, antiskating, på samme tal som nåletrykket.",
+      "Læg en plade på, du kender godt, og lyt efter forvrængning i begge sider."
+     ]
+    },
+    "Er det helt nyt for dig, så spring punkt tre og fire over og vælg Sony eller AT-LP60XBT. De er indstillet på forhånd."
+   ]
+  },
+  {
+   "nav": "Skift af nål",
+   "title": "Hvornår skal nålen skiftes?",
+   "blocks": [
+    "En nål er af diamant, men den bliver slidt alligevel. Audio-Technica regner med omkring 300 timer for en elliptisk nål som den på AT-VM95E. Det svarer til cirka 400 plader fra start til slut.",
+    "Lyt efter hvislende s-lyde og grumset diskant mod slutningen af en side. Så er det ved at være tid. En slidt nål skader også pladerne, så vent ikke for længe.",
+    "En ny original nål til AT-VM95E koster et par hundrede kroner. Du trækker den gamle af og skubber den nye på."
+   ]
+  }
+ ],
+ "faqTitle": "Spørgsmål om pladespillere",
+ "faq": [
+  {
+   "q": "Hvilken pladespiller er bedst til en begynder?",
+   "a": "Sony PS-LX3BT. Den er automatisk og har forforstærker, så du kun mangler en højttaler. Er budgettet mindre, er AT-LP60XBT næste stop."
+  },
+  {
+   "q": "Kan jeg bruge en Bluetooth-højttaler?",
+   "a": "Ja, hvis pladespilleren kan sende Bluetooth. Det kan Sony, TEAC, AT-LP60XBT og Denver ifølge butikkernes data. Til de andre skal du bruge en højttaler med kabel."
+  },
+  {
+   "q": "Ødelægger en billig pladespiller mine plader?",
+   "a": "En ren nål med korrekt tryk slider meget lidt. Problemet ved de helt billige er, at trykket ofte ikke kan indstilles, og at nålen sjældent bliver skiftet. Spil dine bedste plader på noget bedre."
+  },
+  {
+   "q": "Kan alle pladespillere spille 78'ere?",
+   "a": "Nej. Her kan AT-LP120XUSB, TEAC og Denver dreje hurtigt nok. Gamle lakplader kræver også en bredere nål, som du skal købe for sig."
+  },
+  {
+   "q": "Skal jeg købe en pladespiller med højttalere?",
+   "a": "Kun hvis pris og plads betyder mest. Indbyggede højttalere er små, og de ryster den samme kasse, som nålen arbejder på. En pladespiller uden højttalere og et par små aktive højttalere ved siden af giver en meget bedre lyd."
+  },
+  {
+   "q": "Er en brugt pladespiller et godt køb?",
+   "a": "Det kan den være, men regn med at skifte både nål og rem. Bed om at høre den spille, før du betaler."
+  }
+ ],
+ "related": [
+  "rens-vinylplader",
+  "danske-album-vinyl",
+  "spotify-lossless-bluetooth"
+ ]
+}

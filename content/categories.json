@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "vinyl",
+    "name": "Vinyl",
+    "h1": "Vinyl og alt det, der hører til",
+    "seoTitle": "Vinyl – pladespillere, plader og god pladepleje",
+    "description": "Artikler om vinyl på dansk. Find en pladespiller, der passer til dit budget, og læs, hvordan du passer på pladerne, så de holder i mange år.",
+    "intro": "Pladespillere, pleje og de plader, der gør besværet værd."
+  },
+  {
+    "slug": "lyd-og-streaming",
+    "name": "Lyd og streaming",
+    "h1": "Lyd, der er værd at høre ordentligt",
+    "seoTitle": "Lyd og streaming – sådan får du mere ud af musikken",
+    "description": "Hvorfor lyder den samme sang forskelligt? Vi forklarer lydstyrke, lossless og trådløs lyd på almindeligt dansk, så du ved, hvad du lytter til.",
+    "intro": "Teknikken bag det, der når frem til dine ører, forklaret uden fagsprog."
+  },
+  {
+    "slug": "dansk-musik",
+    "name": "Dansk musik",
+    "h1": "Dansk musik, vi bliver ved med at vende tilbage til",
+    "seoTitle": "Dansk musik – album, sange og historierne bag",
+    "description": "Artikler om dansk musik fra Gasolin' til Agnes Obel. Vi skriver om album, der har holdt, og om de historier, der gemmer sig bag dem.",
+    "intro": "Album og sange fra den hjemlige hylde."
+  }
+]

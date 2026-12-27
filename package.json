@@ -1,0 +1,16 @@
+{
+  "name": "musikblogger-dk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs && node check.mjs",
+    "check": "node check.mjs",
+    "dev": "npm run build && wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6",
+    "wrangler": "^4.170.0"
+  }
+}

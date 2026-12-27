@@ -1,0 +1,120 @@
+{
+ "type": "post",
+ "slug": "rens-vinylplader",
+ "category": "vinyl",
+ "breadcrumb": "Rens vinylplader",
+ "keywords": "rengøring plader lp børste destilleret vand støv knas statisk",
+ "seoTitle": "Rens vinylplader derhjemme – sådan undgår du ridser",
+ "description": "Sådan renser du vinylplader uden at skade dem. Trin for trin med børste og vand, og hvad du skal holde dig fra, ifølge folk, der passer på arkiver.",
+ "h1": "Beskidte plader kan ofte reddes, hvis du tager det i den rigtige rækkefølge",
+ "teaser": "Børste først, vand bagefter. Og lad aldrig nålen gøre arbejdet.",
+ "excerpt": "De fleste knas på en brugt plade er snavs og ikke ridser. Det er godt nyt, for snavs kan fjernes. Du skal bare gøre det i den rigtige rækkefølge.",
+ "published": "2026-12-27",
+ "updated": "2026-12-27",
+ "hero": {
+  "image": "hero-plade-i-haand",
+  "alt": "Hånd, der holder en lp i kanten foran en lys væg",
+  "pos": "30% 45%"
+ },
+ "intro": [
+  "De fleste knas på en brugt plade er snavs og ikke ridser. Det er godt nyt, for snavs kan fjernes.",
+  "Vi har set på, hvordan det amerikanske nationalbibliotek, Library of Congress, og lydarkivernes forening IASA passer på deres plader. De passer på optagelser, der ikke kan erstattes, så de tager ingen chancer. Heldigvis kan du gøre næsten det samme hjemme."
+ ],
+ "sections": [
+  {
+   "nav": "Før hver side",
+   "title": "Ti sekunder før hver side",
+   "blocks": [
+    "En børste med kulfiber er det eneste, du skal bruge til daglig. Hårene leder den statiske elektricitet væk, så støvet slipper. Lad pladen dreje et par omgange, mens børsten hviler let på overfladen. Træk den så langsomt ud mod kanten.",
+    "Du må ikke trykke. Børsten skal samle støvet op og ikke skubbe det ned i rillen.",
+    {
+     "gear": {
+      "id": "pro-ject-brush-it",
+      "name": "Pro-Ject Brush It",
+      "text": "Enkel pladebørste i en holder, der også beskytter hårene, når den ligger fremme.",
+      "price": "Omkring 100 kr.",
+      "checked": "2026-12-27",
+      "stores": [
+       {
+        "store": "csmegastore",
+        "url": "https://www.csmegastore.dk/i/10163808/pro-ject-brush-it-pladeb%c3%b8rste-sort-og-hvid-1-stk"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nav": "Når den er snavset",
+   "title": "Når pladen er rigtig snavset",
+   "blocks": [
+    "Fedtede fingre og gammelt støv kræver vand. Brug demineraliseret vand, som du kan købe i et supermarked eller på en tankstation. Vand fra hanen indeholder kalk, og den lægger sig i rillen, når vandet tørrer.",
+    {
+     "ol": [
+      "Børst det løse støv af først. Ellers gnider du det rundt, når pladen bliver våd.",
+      "Bland demineraliseret vand med en enkelt dråbe mildt opvaskemiddel uden farve og parfume.",
+      "Fugt en ren mikrofiberklud. Tør pladen i samme retning som rillerne, altså rundt og ikke på tværs.",
+      "Hold etiketten i midten tør.",
+      "Skyl med demineraliseret vand uden sæbe, til der ikke er mere tilbage. Rester af sæbe kan høres.",
+      "Stil pladen på højkant på et opvaskestativ, og lad den tørre helt, før den kommer i omslaget."
+     ]
+    },
+    "Er den stadig beskidt, så tag en omgang til. Det er den samme metode, bare gentaget. En ridse kan du derimod ikke vaske væk."
+   ]
+  },
+  {
+   "nav": "Må du bruge sprit?",
+   "title": "Må du bruge sprit?",
+   "blocks": [
+    "Her er kilderne ikke enige. <a href=\"https://iasa-web.org/node/476\" target=\"_blank\" rel=\"noopener\">IASA skriver</a>, at isopropylalkohol kan fjerne fedt fra vinyl. <a href=\"https://thevinylpress.com/cleaning-and-archival-standards-of-care/\" target=\"_blank\" rel=\"noopener\">Library of Congress</a> bruger i stedet et mildt rensemiddel og skyller med demineraliseret vand.",
+    "Vores råd er at lade være, så længe sæbevandet virker.",
+    {
+     "note": "Brug aldrig sprit på gamle 78'ere. De er tit lavet af shellak, og det kan alkohol opløse."
+    }
+   ]
+  },
+  {
+   "nav": "Undgå det her",
+   "title": "Fire ting, du skal holde dig fra",
+   "blocks": [
+    {
+     "ul": [
+      "At lade nålen rense pladen. Trykket under spidsen er stort nok til at slibe snavset ned i vinylen.",
+      "Køkkenrulle og viskestykker. Fibrene ridser og bliver hængende.",
+      "Vinduesrens og universalrens. Du ved ikke, hvad der er i dem, og de er ikke lavet til plast.",
+      "Varme. Læg aldrig en våd plade på en radiator, for den slår sig."
+     ]
+    }
+   ]
+  },
+  {
+   "nav": "Opbevaring",
+   "title": "Hold dem rene bagefter",
+   "blocks": [
+    "Skift det gamle papiromslag ud, hvis det er snavset eller ru. Et glat inderomslag af plast ridser mindre. Vend åbningen opad inde i coveret, så støvet ikke falder ind, og pladen ikke triller ud.",
+    "Stil pladerne lodret og tæt, men ikke så tæt, at du skal hive i dem. Undgå kælderen. Fugt giver skimmel, og det er sværere at slippe af med end støv.",
+    "Tag altid fat i kanten og etiketten. Så kan du nøjes med børsten næste gang."
+   ]
+  }
+ ],
+ "faqTitle": "Kort om at rense plader",
+ "faq": [
+  {
+   "q": "Hvor tit skal en plade vaskes?",
+   "a": "Kun når den er snavset. En plade, der er vasket ordentligt én gang, kan klare sig med børsten bagefter."
+  },
+  {
+   "q": "Skal nye plader også renses?",
+   "a": "Et strøg med børsten er nok til de fleste. Knaser en ny plade, kan der sidde støv fra fabrikken, og så hjælper en omgang vand."
+  },
+  {
+   "q": "Kan det betale sig at købe en pladevasker?",
+   "a": "Først når du har et par hundrede plader eller køber mange brugte. Maskiner, der suger væsken op, er ifølge IASA den mest effektive metode."
+  }
+ ],
+ "related": [
+  "bedste-pladespiller",
+  "danske-album-vinyl",
+  "loudness-krigen"
+ ]
+}

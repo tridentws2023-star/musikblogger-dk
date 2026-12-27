@@ -1,0 +1,95 @@
+{
+  "name": "Musikblogger",
+  "domain": "musikblogger.dk",
+  "origin": "https://musikblogger.dk",
+  "lang": "da",
+  "locale": "da_DK",
+  "tagline": "for dig, der hører efter",
+  "email": "musikbloggerda@gmail.com",
+  "company": "Trident Web Solutions SRL",
+  "indexable": true,
+  "stores": {
+    "proshop": {
+      "name": "Proshop"
+    },
+    "csmegastore": {
+      "name": "CS Megastore"
+    }
+  },
+  "photo": {
+    "src": "/om/rasmus-klit.jpg",
+    "w": 1122,
+    "h": 1402,
+    "alt": "Portræt af Rasmus Klit i mørkeblå blazer",
+    "name": "Rasmus Klit",
+    "linkedin": "https://www.linkedin.com/in/rasmus-klit-421008459/"
+  },
+  "footer": {
+    "line": "Musikblogger handler om musik og om det udstyr, du hører den på. Læs <a href=\"/artikler/\">artiklerne</a>, find grej i <a href=\"/grejguides/\">guiderne</a>, eller <a href=\"/kontakt/\">skriv til os</a>, hvis du har en idé.",
+    "ad": "Links til butikker er annoncelinks. Køber du noget via dem, kan vi få en provision, og du betaler det samme.",
+    "links": [
+      {
+        "label": "Om os",
+        "href": "/om-os/",
+        "top": true
+      },
+      {
+        "label": "Sådan vurderer vi grej",
+        "href": "/saadan-vurderer-vi/",
+        "top": true
+      },
+      {
+        "label": "Kontakt",
+        "href": "/kontakt/",
+        "top": true
+      },
+      {
+        "label": "Privatlivspolitik",
+        "href": "/privatlivspolitik/"
+      }
+    ]
+  },
+  "strings": {
+    "home": "Forside",
+    "skip": "Spring til indhold",
+    "mainNav": "Hovedmenu",
+    "footNav": "Emner",
+    "menu": "Menu",
+    "close": "Luk",
+    "guides": "Grejguides",
+    "allPosts": "Alle artikler",
+    "topics": "Emner",
+    "search": "Søg",
+    "searchLabel": "Hvad vil du læse om?",
+    "searchPh": "Fx vinyl",
+    "searchTitle": "Søg på Musikblogger",
+    "searchDesc": "Søg i alle artikler og grejguides på Musikblogger.",
+    "updated": "Opdateret",
+    "minRead": "min. læsning",
+    "readMore": "Læs videre",
+    "breadcrumb": "Brødkrummer",
+    "toc": "På siden",
+    "related": "Læs også",
+    "model": "Model",
+    "score": "Score",
+    "total": "Samlet score",
+    "outOf": "ud af 10",
+    "toStore": "Til butik",
+    "checked": "Pris tjekket",
+    "adBadge": "Annoncelink",
+    "specs": "Specifikationer",
+    "pros": "Plusser",
+    "cons": "Minusser",
+    "faqNav": "Spørgsmål og svar",
+    "startWith": "Begynd med",
+    "sideGear": "Pladespillere lige nu",
+    "sideGearAll": "Se hele guiden",
+    "write": "Skriv til os",
+    "writeText": "Ris, ros eller en god idé til en artikel er altid velkommen.",
+    "disclosure": "Vi har ikke haft pladespillerne i hænderne. Vurderingen bygger på producenternes data og på andres tests, som vi linker til.",
+    "disclosureLink": "Sådan vurderer vi grej",
+    "nfTitle": "Her er der helt stille",
+    "nfText": "Siden findes ikke, eller også er den flyttet.",
+    "nfHome": "Gå til forsiden"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "path": "/privatlivspolitik/",
+  "updated": "2026-12-27",
+  "breadcrumb": "Privatlivspolitik",
+  "h1": "Privatlivspolitik",
+  "seoTitle": "Privatlivspolitik og cookies på Musikblogger",
+  "description": "Musikblogger sætter ingen cookies og bruger ingen statistikværktøjer. Læs, hvilke oplysninger der behandles, når du besøger siden eller skriver til os.",
+  "lede": "Den korte udgave er, at vi ved meget lidt om dig, og sådan vil vi gerne have det.",
+  "sections": [
+    {
+      "title": "Hvem er ansvarlig?",
+      "blocks": [
+        "Dataansvarlig er {company}, som driver {name}.dk. Du kan skrive til os på {email}."
+      ]
+    },
+    {
+      "title": "Hvad sker der, når du læser med?",
+      "blocks": [
+        "Siden sætter ingen cookies og bruger ingen værktøjer til statistik eller annoncesporing. Skrifttyper og billeder ligger på vores egen side.",
+        "Siden leveres af Cloudflare. For at kunne vise den og beskytte den mod angreb behandler Cloudflare tekniske oplysninger som din ip-adresse. Det sker på baggrund af vores legitime interesse i en sikker side."
+      ]
+    },
+    {
+      "title": "Hvad sker der, når du klikker på en butik?",
+      "blocks": [
+        "Butikken eller et annoncenetværk kan sætte en cookie, der viser, at du kom fra os. Den cookie styrer vi ikke. Læs butikkens egen cookiepolitik, hvis du vil vide mere."
+      ]
+    },
+    {
+      "title": "Hvad sker der, når du skriver en mail?",
+      "blocks": [
+        "Vi bruger din mailadresse og det, du skriver, til at svare dig. Mails, der ikke længere er relevante, bliver slettet. Vores mailkonto ligger hos Google."
+      ]
+    },
+    {
+      "title": "Hvilke rettigheder har du?",
+      "blocks": [
+        "Du kan bede om at se, rette eller få slettet de oplysninger, vi har om dig. Skriv til {email}, så ordner vi det. Du kan også klage til <a href=\"https://www.datatilsynet.dk/\" target=\"_blank\" rel=\"noopener\">Datatilsynet</a>."
+      ]
+    }
+  ]
+}

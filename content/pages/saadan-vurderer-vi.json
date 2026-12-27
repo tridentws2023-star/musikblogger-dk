@@ -1,0 +1,63 @@
+{
+  "path": "/saadan-vurderer-vi/",
+  "updated": "2026-12-27",
+  "breadcrumb": "Sådan vurderer vi grej",
+  "h1": "Sådan vurderer vi grej",
+  "seoTitle": "Vores metode – sådan får grejet sine point",
+  "description": "Se, hvordan Musikblogger vælger modeller til grejguiderne, giver point fra 1 til 10 og tjener penge på annoncelinks til butikkerne.",
+  "lede": "Vi har ikke et testlokale. Til gengæld læser vi dem, der har.",
+  "sections": [
+    {
+      "title": "Hvor kommer oplysningerne fra?",
+      "blocks": [
+        "Vi begynder med producentens data og butikkens produktside. Derefter læser vi tests fra medier, som selv har haft udstyret på bordet. Når en vurdering bygger på en bestemt test, linker vi til den.",
+        "Findes der ingen troværdig test af en model, skriver vi det. Så bygger pointene kun på specifikationerne, og det skal du tage med i overvejelserne."
+      ]
+    },
+    {
+      "title": "Hvad betyder pointene?",
+      "blocks": [
+        "Hver model får fire karakterer fra 1 til 10. Hos pladespillere er det lyd, byggekvalitet, betjening og pris. Den samlede score er gennemsnittet, så du kan regne den efter.",
+        {
+          "table": {
+            "caption": "Hvad scoren betyder",
+            "head": [
+              "Score",
+              "Betydning"
+            ],
+            "rows": [
+              [
+                "8 til 10",
+                "Et sikkert køb til de fleste"
+              ],
+              [
+                "7 til 7,9",
+                "God, hvis du kan leve med minusserne"
+              ],
+              [
+                "5,5 til 6,9",
+                "Kun til et bestemt behov"
+              ],
+              [
+                "Under 5,5",
+                "Kig videre"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Hvordan vælger vi modellerne?",
+      "blocks": [
+        "Modellen skal kunne købes i en dansk butik på det tidspunkt, hvor guiden bliver skrevet eller opdateret. Vi skriver datoen for pristjekket ved hver model. Priserne ændrer sig, så det er altid butikkens pris, der gælder."
+      ]
+    },
+    {
+      "title": "Hvordan tjener siden penge?",
+      "blocks": [
+        "Knapperne til butikkerne er annoncelinks. Køber du noget via dem, kan vi få en provision. Det ændrer hverken din pris eller rækkefølgen i guiden."
+      ]
+    }
+  ]
+}

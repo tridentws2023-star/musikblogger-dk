@@ -1,0 +1,36 @@
+{
+  "path": "/kontakt/",
+  "updated": "2026-12-27",
+  "schema": "ContactPage",
+  "breadcrumb": "Kontakt",
+  "h1": "Skriv til Musikblogger",
+  "seoTitle": "Kontakt Musikblogger – ønsker, tips og samarbejde",
+  "description": "Har du et ønske, en anbefaling eller et forslag til samarbejde? Skriv til Musikblogger på mail. Du er altid velkommen.",
+  "lede": "Har du et ønske, en anbefaling eller et forslag til samarbejde? Du er velkommen. Skriv til os.",
+  "intro": [
+    {
+      "mailbox": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Hvad kan du skrive om?",
+      "blocks": [
+        {
+          "ul": [
+            "Et album eller et emne, du gerne vil læse om",
+            "En anbefaling af ny musik eller af udstyr, der fortjener omtale",
+            "Et forslag til samarbejde, hvis du er musiker, blogger, pladeselskab eller butik",
+            "En fejl, vi skal have rettet"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gør det let for os at svare",
+      "blocks": [
+        "Skriv kort, hvad det drejer sig om, i emnefeltet. Gælder det en bestemt artikel, må du gerne sætte et link ind. Sender du musik, så brug et link til at streame den i stedet for at vedhæfte store filer."
+      ]
+    }
+  ]
+}

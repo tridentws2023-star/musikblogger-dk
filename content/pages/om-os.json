@@ -1,0 +1,48 @@
+{
+  "path": "/om-os/",
+  "updated": "2026-12-27",
+  "schema": "AboutPage",
+  "breadcrumb": "Om os",
+  "h1": "Folkene bag Musikblogger",
+  "seoTitle": "Om os – hvem skriver på Musikblogger?",
+  "description": "Musikblogger er en dansk blog om musik, vinyl og lyd. Læs, hvem der skriver artiklerne, hvad vi dækker, og hvordan du får fat i os.",
+  "lede": "En dansk blog om musik og om det udstyr, der spiller den.",
+  "intro": [
+    "Her finder du historier om album, forklaringer på lyd og guides til grej. Det hele er skrevet til folk, der godt kan lide at høre efter, men som ikke gider slås med fagsprog."
+  ],
+  "sections": [
+    {
+      "title": "Hvem skriver?",
+      "blocks": [
+        {
+          "photo": [
+            "Alle artikler på Musikblogger er skrevet af Rasmus Klit.",
+            "Til nogle emner henter vi hjælp hos professionelle tekstforfattere, bloggere og musikere. De kender hver deres hjørne af musikken."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hvad skriver vi om?",
+      "blocks": [
+        "Bloggen har to spor. Det ene er musikken selv, med danske album og historierne bag dem. Det andet er lyden og udstyret, fra pladespillere til streaming.",
+        "I grejguiderne samler vi data og andres tests og giver hver model point. Du kan læse mere om <a href=\"/saadan-vurderer-vi/\">vores metode</a>."
+      ]
+    },
+    {
+      "title": "Hvem betaler?",
+      "blocks": [
+        "Det er gratis at læse med. Når du klikker på en knap til en butik og køber noget, kan vi få en provision. Prisen er den samme for dig, og butikkerne kan ikke købe sig til en bedre placering."
+      ]
+    },
+    {
+      "title": "Skriv endelig",
+      "blocks": [
+        "Har du en rettelse, et ønske eller et godt tip, vil vi gerne høre det.",
+        {
+          "mailbox": true
+        }
+      ]
+    }
+  ]
+}

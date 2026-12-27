@@ -1,0 +1,81 @@
+{
+ "type": "post",
+ "slug": "loudness-krigen",
+ "category": "lyd-og-streaming",
+ "breadcrumb": "Loudness-krigen",
+ "keywords": "lufs lydstyrke mastering dynamik metallica death magnetic spotify volumen",
+ "seoTitle": "Loudness-krigen forklaret – hvad er LUFS, og hvem vandt?",
+ "description": "I årevis blev musik gjort højere og højere. Læs, hvad det kostede, hvorfor Spotify skruer ned for de højeste sange, og hvordan du selv hører forskel.",
+ "h1": "Kampen om at lyde højest er slut, og musikken er bedre tjent med det",
+ "teaser": "Pladeselskaberne skruede op år efter år. Så kom streamingtjenesterne og skruede ned igen.",
+ "excerpt": "I september 2008 opdagede fans af Metallica noget mærkeligt. Bandets nye album lød bedre i et computerspil end på cd.",
+ "published": "2026-12-27",
+ "updated": "2026-12-27",
+ "hero": {
+  "image": "hero-mixer",
+  "alt": "Skydere og lysende knapper på en mixerpult set tæt på",
+  "pos": "60% 50%"
+ },
+ "intro": [
+  "I september 2008 opdagede fans af Metallica noget mærkeligt. Bandets nye album, Death Magnetic, lød bedre i computerspillet Guitar Hero end på cd. Cd'en var skruet så højt op, at trommerne knasede.",
+  "Lydteknikeren Ian Shepherd målte forskellen. Cd'en var <a href=\"https://www.rollingstone.com/music/news/fans-complain-after-death-magnetic-sounds-better-on-guitar-hero-than-cd-20080918\" target=\"_blank\" rel=\"noopener\">ti decibel højere end spillet</a>, og til gengæld var næsten al dynamik væk. Omkring 20.000 fans skrev under på, at de gerne ville have albummet mikset om."
+ ],
+ "sections": [
+  {
+   "nav": "Hvorfor så højt?",
+   "title": "Hvorfor skulle alting være så højt?",
+   "blocks": [
+    "Ørerne snyder os. Spiller du den samme sang to gange, og den ene er en smule højere, vil de fleste kalde den bedst. Det vidste pladeselskaberne godt. Ingen ville have den sang, der lød svag i radioen lige efter konkurrentens.",
+    "Der er bare et loft over, hvor højt et digitalt signal kan være. Når toppene rammer loftet, kan du kun få mere lydstyrke ved at løfte de svage passager. Det gør man med kompression. Forskellen mellem svagt og kraftigt bliver mindre, og til sidst er der ingen tilbage.",
+    "Resultatet lyder flot i ti sekunder og trættende efter tyve minutter. Trommen har ikke længere noget at springe frem fra."
+   ]
+  },
+  {
+   "nav": "Hvad er LUFS?",
+   "title": "Hvad betyder LUFS?",
+   "blocks": [
+    "LUFS er en måleenhed for, hvor højt lyd føles for et menneske. Den tager hensyn til, at vi hører mellemtoner bedre end dyb bas. Tallene er negative, og jo tættere på nul, desto højere er sangen.",
+    "Med den enhed kunne streamingtjenesterne gøre noget, radioen aldrig fik styr på. De kunne måle hver sang og spille dem alle i samme styrke."
+   ]
+  },
+  {
+   "nav": "Spotify skruer ned",
+   "title": "Så begyndte Spotify at skrue ned",
+   "blocks": [
+    "Spotify afspiller som udgangspunkt musik ved minus 14 LUFS. Det står i <a href=\"https://support.spotify.com/dk/artists/article/loudness-normalization/\" target=\"_blank\" rel=\"noopener\">deres egen vejledning til kunstnere</a>. En sang, der er masteret til minus 7, bliver altså skruet syv decibel ned.",
+    "Selve filen bliver ikke ændret. Der bliver kun skruet på volumen, mens du lytter. Hører du et helt album, får alle numre samme justering, så de stille sange stadig er stille.",
+    {
+     "note": "Det er hele pointen. Den, der ødelagde sin dynamik for at lyde højest, lyder nu lige så højt som alle andre. Bare fladere."
+    },
+    "Derfor er der ikke længere nogen gevinst ved at presse lyden i bund. Mange nye udgivelser er stadig høje, for vanen sidder dybt. Men nu er det et valg og ikke et kapløb."
+   ]
+  },
+  {
+   "nav": "Hør det selv",
+   "title": "Sådan hører du forskellen selv",
+   "blocks": [
+    {
+     "ol": [
+      "Find indstillingerne for lydkvalitet i Spotify, og se efter volumenniveau. Vælg normal.",
+      "Find en rocksang fra midten af 1980'erne, som ikke er mærket remaster, og en fra omkring 2005. Spil dem lige efter hinanden.",
+      "Lyt kun til lilletrommen. På den gamle springer den ofte frem. På den nyere ligger den tit som en del af væggen."
+     ]
+    },
+    "Undgå indstillingen høj, når du vil lytte efter dynamik. Den løfter alt til minus 11 LUFS og bruger en limiter på de stille numre. På en festhøjttaler er det fint, men i et par gode hovedtelefoner er det spild."
+   ]
+  },
+  {
+   "nav": "Og vinyl?",
+   "title": "Er vinyl så bedre?",
+   "blocks": [
+    "Nogle gange. En lp kan ikke skæres lige så højt som en cd, for så hopper nålen. Derfor får vinyludgaven ofte sin egen, mere rolige master.",
+    "Det er bare ingen garanti. Er den samme hårde master brugt til begge dele, bliver den ikke blødere af at ligge i en rille. Lyt først, og køb bagefter. Så kan du bruge pengene på <a href=\"/bedste-pladespiller/\">en god pladespiller</a>."
+   ]
+  }
+ ],
+ "related": [
+  "spotify-lossless-bluetooth",
+  "bedste-pladespiller",
+  "danske-album-vinyl"
+ ]
+}
