@@ -120,6 +120,7 @@ a:is(.tags>*):hover{background:var(--red-d)}
 .steps-ol{counter-reset:s}.steps-ol li{counter-increment:s;position:relative;padding:1px 0 0 52px;min-height:36px}.steps-ol li+li{margin-top:18px}
 .steps-ol li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;display:grid;place-items:center;background:var(--red);color:#fff;font:400 1.15rem/1 var(--head)}
 .disc{padding:16px 20px;background:var(--soft);font-size:.875rem;line-height:1.6;margin-bottom:28px}
+.fig{margin:28px 0}.fig img{display:block;width:100%;height:auto}.fig figcaption{margin-top:10px;font-size:.9375rem;line-height:1.5;color:var(--mute)}
 .note{margin:28px 0;padding:20px 24px;background:var(--blush);color:var(--ink)}
 .scroll{overflow-x:auto;margin-top:22px}
 table{border-collapse:collapse;width:100%;font-size:.875rem;line-height:1.45}

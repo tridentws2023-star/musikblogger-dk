@@ -36,6 +36,7 @@ export const blocks = (site, list, m) => list.map((b) => {
   if (b.table) return table(b.table.head, b.table.rows, b.table.caption);
   if (b.album) { const a = b.album; return `<article class="album"><p class="yr">${a.year}</p><div><h3>${esc(a.title)}</h3><p class="by">${esc(a.artist)}</p>${a.text.map((t) => `<p>${fill(site, t)}</p>`).join('')}<p class="start"><b>${esc(site.strings.startWith)}</b> ${esc(a.track)}</p></div></article>`; }
   if (b.gear) { const g = b.gear; return `<aside class="gear">${img(m, 'p-' + g.id, { alt: g.name, sizes: '120px', max: 480 })}<div><h3>${esc(g.name)}</h3><p>${esc(g.text)}</p><p class="price">${esc(g.price)} <span>${site.strings.checked} ${fmtDate(g.checked)}</span></p></div>${buy(site, g)}</aside>`; }
+  if (b.fig) return `<figure class="fig">${img(m, b.fig.image, { alt: b.fig.alt, sizes: '(max-width:1040px) 92vw, 796px' })}<figcaption>${fill(site, b.fig.caption)}</figcaption></figure>`;
   if (b.mailbox) return `<p class="mailbox">${fill(site, '{email}')}</p>`;
   if (b.photo) { const p = site.photo; return `<figure class="portrait"><img src="${p.src}" width="${p.w}" height="${p.h}" alt="${esc(p.alt)}"><figcaption><b>${esc(p.name)}</b>${b.photo.map((t) => `<p>${fill(site, t)}</p>`).join('')}<a href="${esc(p.linkedin)}" target="_blank" rel="noopener">LinkedIn</a></figcaption></figure>`; }
   throw new Error('Unknown block: ' + JSON.stringify(b).slice(0, 80));

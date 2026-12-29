@@ -10,12 +10,12 @@
  "teaser": "Du behøver ikke bruge en formue. Men der er stor forskel på, hvad du får for pengene.",
  "excerpt": "Vinyl er blevet populært igen, og det kan ses på hylderne. Der findes pladespillere til 500 kroner og til 50.000. Her er syv, du kan købe i danske butikker lige nu.",
  "published": "2026-12-27",
- "updated": "2026-12-27",
+ "updated": "2026-12-29",
  "checked": "2026-12-27",
  "hero": {
-  "image": "hero-pladespiller",
-  "alt": "Sort plade, der drejer rundt på en pladespiller med sølvfarvet tonearm set oppefra",
-  "pos": "60% 50%"
+  "image": "hero-naal-paa-plade",
+  "alt": "Mat grå pladespiller fra Vieta med sort tonearm og grøn nål, der spiller en LP i sollys",
+  "pos": "40% 100%"
  },
  "intro": [
   "En pladespiller er en enkel maskine. En motor drejer pladen, og en nål følger rillen. Alligevel lyder to modeller sjældent ens, for det hele afhænger af, hvor roligt nålen får lov at arbejde.",
@@ -659,6 +659,13 @@
       "Stil modvirkningen af skubbet indad, antiskating, på samme tal som nåletrykket.",
       "Læg en plade på, du kender godt, og lyt efter forvrængning i begge sider."
      ]
+    },
+    {
+     "fig": {
+      "image": "foto-tonearm-modvaegt",
+      "alt": "Pladespiller med tonearmen i hvileposition. Modvægten med tal sidder bagest på armen, og knappen til antiskating sidder på soklen ved siden af",
+      "caption": "Det runde lod med tal bagest på armen er modvægten, som bestemmer nåletrykket. Knappen på soklen ved siden af styrer antiskating. Billedet viser vores egen Vieta, som ikke er med i sammenligningen."
+     }
     },
     "Er det helt nyt for dig, så spring punkt tre og fire over og vælg Sony eller AT-LP60XBT. De er indstillet på forhånd."
    ]
